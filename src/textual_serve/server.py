@@ -267,6 +267,7 @@ class Server:
             "app_websocket_url": get_websocket_url("websocket"),
         }
         context["config"] = {
+            "title": self.title,
             "static": {
                 "url": get_url("static", filename="/").rstrip("/") + "/",
             },
